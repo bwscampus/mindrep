@@ -51,7 +51,7 @@ not a leaked database or backup.
 | API-9 | `/api/health` returns `{"status":"ok"}` and nothing else | `npm run smoke` |
 | API-10 | Production refuses to boot on `ALLOWED_HOSTS=*` or an `http://` base URL | verified by running it |
 | LIC-1 | PolyForm Noncommercial 1.0.0, and `package.json` agrees | `LICENSE.md` |
-| OPS-1, OPS-2 | CI runs import check, smoke test and `npm audit`; lockfile committed; Dependabot grouped weekly | `.github/` |
+| OPS-1 | CI runs import check, smoke test and `npm audit`; lockfile committed | `.github/` |
 
 ## Not applicable to this architecture
 
